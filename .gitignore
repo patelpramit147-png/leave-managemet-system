@@ -1,0 +1,18 @@
+# Build artifacts
+target/
+
+# IDE files
+.idea/
+*.iml
+
+# Tomcat plugin files
+.smarttomcat/
+
+# Logs
+*.log
+
+# Sensitive configuration files
+src/main/resources/hibernate.cfg.xml
+
+# Database files (if sensitive)
+database.sql
